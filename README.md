@@ -1,4 +1,4 @@
-# 🧠 Opinion Dynamics Simulation
+# Opinion Dynamics Simulation 📊
 
 Simulation of collective opinion evolution on social networks  
 using a **bounded-confidence model (Deffuant–Weisbuch)** with configurable topology and noise.
@@ -11,12 +11,11 @@ This project studies how a group of agents adjust their opinions through repeate
 
 Each agent holds an opinion \(x_i(t) \in [-1, 1]\).  
 At each time step:
-\[
-x_i(t+1) = \mathrm{clip}\!\big((1-\alpha)x_i(t) + \alpha m_i(t) + \sigma \eta_i(t)\big)
-\]
+x_i(t+1) = clip((1 - alpha) * x_i(t) + alpha * m_i(t) + sigma * eta_i(t))
+
 where:
 - **α** – conformity rate (how much an agent moves toward the average of its neighbors)
-- **ε** – bounded confidence threshold (interacts only if \(|x_i - x_j| \le ε\))
+- **ε** – bounded confidence threshold (interacts only if |x_i - x_j| ≤ ε)
 - **σ** – noise strength (randomness or external media influence)
 
 ---
